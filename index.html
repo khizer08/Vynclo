@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>VyncLo — Influencer Marketing Agency</title>
+    <meta name="description" content="VyncLo connects brands with influencers globally, with a focus on USA and Gulf markets. Influencer discovery, campaign management, and brand growth." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs/%3E%3Cg fill='none' stroke='%23B33791' stroke-width='4'%3E%3Ccircle cx='32' cy='32' r='28'/%3E%3Cpath d='M16 40l8-16 8 8 16-8'/%3E%3C/g%3E%3C/svg%3E" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="#home" class="logo" aria-label="VyncLo Home">VyncLo</a>
+            <nav class="primary-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact" class="btn btn-gradient">Get Started</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-inner">
+                <div class="hero-content reveal">
+                    <h1>Connect Brands with Influencers</h1>
+                    <p>VyncLo is a global Influencer Marketing Agency specializing in the USA and Gulf markets. We help brands scale with authentic creator partnerships.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-gradient btn-lg">Get Started</a>
+                        <a href="#services" class="btn btn-outline">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal" aria-hidden="true">
+                    <!-- Decorative SVG Illustration -->
+                    <svg class="hero-svg" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Connecting brands and influencers">
+                        <defs>
+                            <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#B33791"/>
+                                <stop offset="100%" stop-color="#C562AF"/>
+                            </linearGradient>
+                        </defs>
+                        <g fill="none" stroke="url(#grad)" stroke-width="6" stroke-linecap="round">
+                            <circle cx="120" cy="200" r="70" opacity="0.5"/>
+                            <circle cx="480" cy="160" r="90" opacity="0.35"/>
+                            <path d="M190 200 C 260 120, 340 240, 390 160" opacity="0.8"/>
+                            <path d="M190 220 C 270 300, 330 120, 390 180" opacity="0.6"/>
+                        </g>
+                        <g fill="#FEC5F6" opacity="0.55">
+                            <circle cx="120" cy="200" r="10"/>
+                            <circle cx="480" cy="160" r="12"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container grid-2 cols-gap-lg">
+                <div class="reveal">
+                    <h2>About VyncLo</h2>
+                    <p>We connect ambitious brands with high-performing creators to drive awareness, trust, and conversions. From influencer discovery to campaign management, we deliver measurable growth with a data-first approach.</p>
+                    <ul class="checklist">
+                        <li>Curated influencer network across USA and Gulf</li>
+                        <li>End-to-end campaign execution</li>
+                        <li>Transparent performance reporting</li>
+                    </ul>
+                </div>
+                <div class="about-media reveal" aria-hidden="true">
+                    <div class="about-card">
+                        <div class="badge">Global Reach</div>
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23B33791'/%3E%3Cstop offset='100%25' stop-color='%23C562AF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='%23FEC5F6'/%3E%3Cpath d='M80 420 C 240 300 560 500 720 380' stroke='url(%23g)' stroke-width='12' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='140' cy='420' r='10' fill='%23DB8DD0'/%3E%3Ccircle cx='660' cy='380' r='10' fill='%23DB8DD0'/%3E%3C/svg%3E" alt="Abstract global reach"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section section-muted">
+            <div class="container">
+                <h2 class="section-title reveal">Our Services</h2>
+                <div class="cards">
+                    <article class="card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 0-8 8c0 5 8 12 8 12s8-7 8-12a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg>
+                        </div>
+                        <h3>Influencer Discovery</h3>
+                        <p>Find on-brand creators by niche, location, and audience quality with our curated network and vetting.</p>
+                    </article>
+                    <article class="card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6a1 1 0 0 1 1-1h3l1-2h6l1 2h3a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6Zm3 3h12v9H6V9Z"/></svg>
+                        </div>
+                        <h3>Campaign Management</h3>
+                        <p>Briefs, contracts, content approvals, and payments handled end-to-end for a seamless experience.</p>
+                    </article>
+                    <article class="card reveal">
+                        <div class="icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h2v18H3V3Zm4 10h2v8H7v-8Zm4-6h2v14h-2V7Zm4 4h2v10h-2V11Zm4-8h2v18h-2V3Z"/></svg>
+                        </div>
+                        <h3>Brand Growth</h3>
+                        <p>Scale performance with data-driven optimization, multi-market rollouts, and always-on partnerships.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <h2 class="section-title reveal">What Our Partners Say</h2>
+                <div class="slider reveal" data-autoplay="true">
+                    <div class="slider-track">
+                        <figure class="slide">
+                            <blockquote>VyncLo helped us launch in the Gulf with creators who truly understood our audience. Results exceeded our benchmarks.</blockquote>
+                            <figcaption>
+                                <div class="avatar" aria-hidden="true">AK</div>
+                                <div>
+                                    <strong>Amina Khan</strong>
+                                    <span>Growth Lead, D2C Beauty</span>
+                                </div>
+                            </figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <blockquote>From discovery to payments, everything was smooth. We saw a 3.2x ROAS across the campaign.</blockquote>
+                            <figcaption>
+                                <div class="avatar" aria-hidden="true">JR</div>
+                                <div>
+                                    <strong>James Rivera</strong>
+                                    <span>Marketing Director, Tech SaaS</span>
+                                </div>
+                            </figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <blockquote>Creators loved the brief and the process. We built long-term relationships and consistent monthly content.</blockquote>
+                            <figcaption>
+                                <div class="avatar" aria-hidden="true">LS</div>
+                                <div>
+                                    <strong>Leyla Saeed</strong>
+                                    <span>Founder, Fashion Label</span>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="slider-controls" aria-label="Testimonials controls">
+                        <button class="btn-icon prev" aria-label="Previous testimonial">&#10094;</button>
+                        <button class="btn-icon next" aria-label="Next testimonial">&#10095;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-muted">
+            <div class="container">
+                <h2 class="section-title reveal">Get in Touch</h2>
+                <form class="contact-form reveal" novalidate>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required />
+                            <span class="error" aria-live="polite"></span>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@company.com" required />
+                            <span class="error" aria-live="polite"></span>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals" required></textarea>
+                        <span class="error" aria-live="polite"></span>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-gradient">Send Message</button>
+                        <p class="form-status" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="brand">
+                <a href="#home" class="logo">VyncLo</a>
+                <p>Influencer Marketing Agency</p>
+            </div>
+            <div class="social">
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zm7 0h3.8v2.1h.1c.5-1 1.8-2.1 3.7-2.1 4 0 4.8 2.6 4.8 6V24h-4v-7.2c0-1.7 0-3.8-2.3-3.8s-2.7 1.8-2.7 3.7V24h-4V8.5z"/></svg>
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2.2a2.8 2.8 0 110 5.6 2.8 2.8 0 010-5.6zM17.8 6.2a1 1 0 100 2 1 1 0 000-2z"/></svg>
+                </a>
+                <a href="mailto:hello@vynclo.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 13 2 6.76V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v.76L12 13Zm0 2 10-6.24V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9.24L12 15Z"/></svg>
+                </a>
+            </div>
+        </div>
+        <div class="legal">
+            <div class="container">
+                <p>© <span id="year"></span> VyncLo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <noscript>For the best experience, please enable JavaScript.</noscript>
+</body>
+</html>
+
+
